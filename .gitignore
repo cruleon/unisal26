@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+risultati_analisi.xlsx
+report_validazione.xlsx
+predizioni_modello.csv
