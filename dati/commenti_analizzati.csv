@@ -1,0 +1,121 @@
+id;data;commento;sentiment;punteggio;topic;categoria;parole_chiave
+1;2026-10-01;Il wifi in biblioteca non funziona MAI 😡 impossibile studiare online;negativo;-2;wi-fi in biblioteca;Wi-Fi;wi-fi in biblioteca
+2;2026-10-01;Bellissimo, un'altra ora di coda in segreteria per un certificato 🙃;negativo;-2;code allo sportello;Segreteria;code allo sportello
+3;2026-10-01;Bus navetta puntuale e comodo, lo uso ogni giorno 👍;positivo;2;navetta;Trasporti;navetta
+4;2026-10-01;il sito dell'universita è un labirinto... x trovare il calendario esami ci ho messo mezz'ora;negativo;-1;sito web;Comunicazione;sito web
+5;2026-10-02;Ho mandato tre email alla segreteria e non ho mai ricevuto risposta.;negativo;-2;email senza risposta;Segreteria;email senza risposta
+6;2026-10-02;Aule studio pulite e silenziose, mi trovo benissimo :);positivo;2;aule studio;Strutture;aule studio
+7;2026-10-02;Il corso di inglese è utile ma i gruppi sono troppo numerosi.;neutro;0;corso di inglese;Didattica;corso di inglese
+8;2026-10-03;Gli orari delle lezioni sono usciti con una settimana di ritrado, non si riesce a organizarsi.;negativo;-1;orari in ritardo;Orari ed esami;orari in ritardo
+9;2026-10-05;Welcome day organizzato benissimo 🎉 ci siamo sentiti accolti;positivo;2;welcome day;Altro;welcome day
+10;2026-10-05;ok;neutro;0;nessun contenuto;Altro;nessun contenuto
+11;2026-10-06;La mensa è migliorata tantissimo quest'anno!!! finalmente c'è anche un'opzione vegetariana ogni giorno 🥗;positivo;2;opzione vegetariana;Mensa;opzione vegetariana
+12;2026-10-06;Il professore di statistica spiega in modo chiarissimo, le lezioni volano.;positivo;2;docente di statistica;Didattica;docente di statistica
+13;2026-10-06;Parcheggio sempre pieno dalle 8:30, bisogna arrivare all'alba 😅;negativo;-1;parcheggio;Trasporti;parcheggio
+14;2026-10-06;Prezzi della mensa un po' alti rispetto alla quantità, però il cibo è buono.;neutro;0;prezzi della mensa;Mensa;prezzi della mensa
+15;2026-10-06;Primo giorno di lezione e già non trovavo l'aula: nessun cartello, nessuna indicazione.;negativo;-1;segnaletica;Strutture;segnaletica
+16;2026-10-08;Orario delle lezioni con buchi di tre ore tra un corso e l'altro... vabbè;negativo;-1;buchi in orario;Orari ed esami;buchi in orario
+17;2026-10-08;La mensa chiude troppo presto, alle 14:15 non c'è più niente 😤;negativo;-1;orari della mensa;Mensa;orari della mensa
+18;2026-10-08;Le prese elettriche in biblioteca sono pochissime, sempre tutte occupate.;negativo;-1;prese elettriche;Biblioteca;prese elettriche
+19;2026-10-08;The library is great but signs are only in Italian, hard for Erasmus students.;neutro;0;cartelli solo in italiano;Biblioteca;cartelli solo in italiano
+20;2026-10-09;Docente molto preparato ma parla troppo veloce e non ripete mai, boh 🤷;neutro;0;ritmo delle lezioni;Didattica;ritmo delle lezioni
+21;2026-10-09;Le slide del corso di economia vengono caricate puntuali, grazie!! 🙏;positivo;1;slide puntuali;Didattica;slide puntuali
+22;2026-10-09;Il wi-fi in aula 3 va e viene, durante le esercitazioni online è un problema.;negativo;-1;wi-fi in aula;Wi-Fi;wi-fi in aula
+23;2026-10-11;Il servizio di tutorato mi ha aiutato tantissimo a preparare analisi.;positivo;2;tutorato;Didattica;tutorato
+24;2026-10-12;Complimenti per l'efficienza: il modulo per la borsa di studio è sparito dal sito il giorno della scadenza.;negativo;-2;borsa di studio;Segreteria;borsa di studio
+25;2026-10-12;Nuove aule: niente di che, ma almeno ci sono le prese.;neutro;0;nuove aule;Strutture;nuove aule
+26;2026-10-12;Il laboratorio di informatica ha computer nuovi e veloci, finalmente 💻;positivo;2;laboratorio di informatica;Strutture;laboratorio di informatica
+27;2026-10-12;Riscaldamento acceso in pieno ottobre con 25 gradi fuori, in aula si muore 🥵;negativo;-2;riscaldamento;Strutture;riscaldamento
+28;2026-10-13;Qualcuno sa se il bar del secondo piano accetta i buoni pasto?;neutro;0;buoni pasto al bar;Altro;buoni pasto al bar
+29;2026-10-13;Lezioni registrate disponibili su Teams: utilissime per chi lavora.;positivo;2;lezioni registrate;Didattica;lezioni registrate
+30;2026-10-13;La segreteria studenti apre solo due mattine a settimana, per chi frequenta è impossibile andarci.;negativo;-1;orari dello sportello;Segreteria;orari dello sportello
+31;2026-10-15;Piattaforma per prenotare gli esami bloccata per tutta la mattina. Ottimo lavoro, davvero.;negativo;-2;piattaforma esami;Orari ed esami;piattaforma esami
+32;2026-10-16;La mensa va bene dai, niente di che 😐;neutro;0;qualità della mensa;Mensa;qualità della mensa
+33;2026-10-16;Navetta delle 18 soppressa senza avviso, sono rimasto a piedi 🤬;negativo;-2;navetta soppressa;Trasporti;navetta soppressa
+34;2026-10-17;Mi piacerebbe che la biblioteca fosse aperta anche la domenica.;neutro;0;apertura domenicale;Biblioteca;apertura domenicale
+35;2026-10-17;Tutto sommato mi trovo bene, anche se alcune cose si potrebbero migliorare.;positivo;1;giudizio generale;Altro;giudizio generale
+36;2026-10-17;boh;neutro;0;nessun contenuto;Altro;nessun contenuto
+37;2026-10-18;Esame spostato senza preavviso, comunicazione pesima.;negativo;-2;esame spostato;Orari ed esami;esame spostato
+38;2026-10-18;Il professore di diritto risponde alle email in giornata, raro e apprezzato.;positivo;2;docente di diritto;Didattica;docente di diritto
+39;2026-10-18;Il distributore automatico del piano terra si mangia le monete da settimane 🙄;negativo;-1;distributori automatici;Strutture;distributori automatici
+40;2026-10-19;Aula magna stracolma, metà di noi seguiva seduta per terra.;negativo;-2;aula magna affollata;Strutture;aula magna affollata
+41;2026-10-20;Corso di programmazione impegnativo ma fatto benissimo, si impara tanto.;positivo;2;corso di programmazione;Didattica;corso di programmazione
+42;2026-10-21;Vendo libro di microeconomia usato, contattatemi in privato.;neutro;0;annuncio;Altro;annuncio
+43;2026-10-21;Il nuovo menù della mensa è vario, ma le porzioni si sono ridotte 🤏;neutro;0;porzioni;Mensa;porzioni
+44;2026-10-21;Gli assistenti di laboratorio sono disponibilissimi.;positivo;2;assistenti di laboratorio;Didattica;assistenti di laboratorio
+45;2026-10-21;Il wi-fi del campus oggi non funziona da nessuna parte 🙃;negativo;-2;wi-fi del campus;Wi-Fi;wi-fi del campus
+46;2026-10-22;Wi-fi still down in building B, no updates from IT.;negativo;-2;wi-fi edificio B;Wi-Fi;wi-fi edificio B
+47;2026-10-22;Ho dovuto usare i giga del telefono per consegnare il compito, inaccettabile.;negativo;-2;connessione assente;Wi-Fi;connessione assente
+48;2026-10-22;La mensa ha introdotto il pagamento con app, comodissimo 😍;positivo;2;pagamento con app;Mensa;pagamento con app
+49;2026-10-22;Il materiale didattico del corso di marketing è aggiornato e interessante.;positivo;2;materiale didattico;Didattica;materiale didattico
+50;2026-10-23;Terzo giorno senza wi-fi. Come dovremmo seguire i corsi online???;negativo;-2;wi-fi assente;Wi-Fi;wi-fi assente
+51;2026-10-23;Wi-fi assente in tutto l'edificio B, nessuna comunicazione ufficiale.;negativo;-2;wi-fi edificio B;Wi-Fi;wi-fi edificio B
+52;2026-10-24;Grazie per il wi-fi che non c'è: almeno studio senza distrazioni 😂;negativo;-1;wi-fi assente;Wi-Fi;wi-fi assente
+53;2026-10-24;Docente di chimica sempre in ritardo di venti minuti 🕐;negativo;-1;ritardo del docente;Didattica;ritardo del docente
+54;2026-10-24;Aule al freddo, il riscaldamento ora è spento. Prima troppo caldo, ora troppo freddo.;negativo;-1;riscaldamento;Strutture;riscaldamento
+55;2026-10-24;Coda infinita alla mensa tra le 13 e le 13:30 😩;negativo;-1;code alla mensa;Mensa;code alla mensa
+56;2026-10-25;Il servizio informatico ha risposto subito alla mia segnalazione, gentilissimi anche se il problema c'è ancora.;positivo;1;assistenza informatica;Wi-Fi;assistenza informatica
+57;2026-10-26;Le esercitazioni di matematica sono la parte più utile del corso.;positivo;1;esercitazioni;Didattica;esercitazioni
+58;2026-10-28;Senza internet in biblioteca non si può neanche consultare il catalogo.;negativo;-2;internet in biblioteca;Wi-Fi;internet in biblioteca
+59;2026-10-28;Orari della biblioteca finalmente estesi fino a mezzanotte durante la sessione: ottima iniziativa!! 👏;positivo;2;orari estesi;Biblioteca;orari estesi
+60;2026-10-28;Ancora niente wi-fi. Ormai è una tradizione 🙂;negativo;-2;wi-fi assente;Wi-Fi;wi-fi assente
+61;2026-10-29;Il wi-fi è tornato... più o meno 🐢;negativo;-1;wi-fi lento;Wi-Fi;wi-fi lento
+62;2026-10-29;Lezione annullata con un messaggio alle 7 del mattino, ero già in treno.;negativo;-2;lezione annullata;Orari ed esami;lezione annullata
+63;2026-10-30;Stampanti della biblioteca fuori servizio, di nuovo. Bene così.;negativo;-1;stampanti;Biblioteca;stampanti
+64;2026-10-31;Il tutor del primo anno ci ha spiegato tutto il piano di studi, chiarissimo.;positivo;2;tutor del primo anno;Didattica;tutor del primo anno
+65;2026-10-31;Le lezioni del venerdì pomeriggio sono sempre semivuote, chissà perché 🤔;neutro;0;frequenza alle lezioni;Didattica;frequenza alle lezioni
+66;2026-11-01;Finalmente posso chiedere i certificati online senza fare la coda!! 🎉;positivo;2;certificati online;Segreteria;certificati online
+67;2026-11-01;Ho scaricato il certificato di iscrizione dal portale in due clic, bravi 👏;positivo;2;portale della segreteria;Segreteria;portale della segreteria
+68;2026-11-02;Il nuovo portale della segreteria è comodo, ma al primo accesso mi ha chiesto la password tre volte.;neutro;0;accesso al portale;Segreteria;accesso al portale
+69;2026-11-02;Mensa: pasta scotta per il terzo giorno di fila 🤢;negativo;-2;qualità del cibo;Mensa;qualità del cibo
+70;2026-11-02;Il portale nuovo funziona, ma non è chiaro dove si caricano i documenti per la tesi.;neutro;0;documenti per la tesi;Segreteria;documenti per la tesi
+71;2026-11-02;Great professors, but the course schedule changes too often.;neutro;0;cambi di orario;Orari ed esami;cambi di orario
+72;2026-11-03;Ottimo il nuovo sportello online della segreteria, ho risolto in 5 minuti.;positivo;2;sportello online;Segreteria;sportello online
+73;2026-11-03;Prenotare un'aula studio con l'app è diventato semplicissimo.;positivo;2;prenotazione aule studio;Strutture;prenotazione aule studio
+74;2026-11-04;Sala lettura rumorosa, la gente parla al telefono senza problemi.;negativo;-1;rumore in sala lettura;Biblioteca;rumore in sala lettura
+75;2026-11-04;Parcheggio bici nuovo davanti alla facoltà, ottima idea.;positivo;2;parcheggio bici;Trasporti;parcheggio bici
+76;2026-11-05;Rete wi-fi veloce e stabile anche in aula magna, era ora.;positivo;2;wi-fi stabile;Wi-Fi;wi-fi stabile
+77;2026-11-05;Mensa ottima oggi, lasagne come a casa 😋;positivo;2;qualità del cibo;Mensa;qualità del cibo
+78;2026-11-05;Navetta più frequente nelle ore di punta, si nota la differenza.;positivo;2;navetta;Trasporti;navetta
+79;2026-11-05;La mensa ha aumentato i prezzi di 50 centesimi senza migliorare nulla.;negativo;-2;prezzi della mensa;Mensa;prezzi della mensa
+80;2026-11-06;La segreteria online ha risposto alla mia richiesta in un'ora. Mai successo prima 😮;positivo;2;risposte rapide;Segreteria;risposte rapide
+81;2026-11-06;Biblioteca: posti sempre esauriti già alle 9.;negativo;-1;posti esauriti;Biblioteca;posti esauriti
+82;2026-11-07;Bagni del terzo piano senza sapone da una settimana.;negativo;-2;bagni;Strutture;bagni
+83;2026-11-07;Sì vabbè, il calendario degli esami esce sempre all'ultimo momento, che sorpresa.;negativo;-1;calendario esami;Orari ed esami;calendario esami
+84;2026-11-08;Mi sono iscritto alla magistrale e la proceduta è stata semplice.;positivo;1;iscrizione;Segreteria;iscrizione
+85;2026-11-08;Aule nuove luminose e con prese a ogni banco.;positivo;2;aule nuove;Strutture;aule nuove
+86;2026-11-10;Il wi-fi adesso funziona benissimo, si vede che hanno cambiato qualcosa.;positivo;2;wi-fi stabile;Wi-Fi;wi-fi stabile
+87;2026-11-10;Esami del secondo appello tutti nello stesso giorno, impossibile prepararli 😭;negativo;-2;appelli sovrapposti;Orari ed esami;appelli sovrapposti
+88;2026-11-11;Il docente di fisica usa esempi pratici, finalmente capisco la materia.;positivo;2;docente di fisica;Didattica;docente di fisica
+89;2026-11-11;Il corso di statistica avanzata dovrebbe avere più esercitazioni pratiche.;neutro;0;più esercitazioni;Didattica;più esercitazioni
+90;2026-11-11;Evento di orientamento al lavoro molto utile, ho fatto due colloqui.;positivo;2;orientamento al lavoro;Altro;orientamento al lavoro
+91;2026-11-12;Manca un posto dove scaldare il pranzo portato da casa.;negativo;-1;spazio per il pranzo;Strutture;spazio per il pranzo
+92;2026-11-13;Professoressa di letteratura appassionante, le sue lezioni sono uno spettacolo ❤️;positivo;2;docente di letteratura;Didattica;docente di letteratura
+93;2026-11-13;Ascensore guasto, con le stampelle è un disastro.;negativo;-2;ascensore guasto;Strutture;ascensore guasto
+94;2026-11-14;Mensa: niente opzioni senza glutine, per chi è celiaco è un problema.;negativo;-1;opzioni senza glutine;Mensa;opzioni senza glutine
+95;2026-11-14;Le comunicazioni arrivano su tre canali diversi e non si capisce quale sia quello ufficiale.;negativo;-1;canali di comunicazione;Comunicazione;canali di comunicazione
+96;2026-11-14;Corso di inglese con il madrelingua: bello, ma i posti sono finiti in un'ora.;neutro;0;posti nei corsi;Didattica;posti nei corsi
+97;2026-11-14;Orario definitivo stabile da tre settimane, un miracolo.;positivo;1;orario stabile;Orari ed esami;orario stabile
+98;2026-11-16;Le lezioni sono interessanti. Gli esami un po' meno.;neutro;0;lezioni ed esami;Didattica;lezioni ed esami
+99;2026-11-17;Wi-fi perfetto, finalmente si può lavorare in biblioteca 🙌;positivo;2;wi-fi in biblioteca;Wi-Fi;wi-fi in biblioteca
+100;2026-11-17;Il servizio di counseling psicologico è stato fondamentale per me in questo periodo.;positivo;2;counseling psicologico;Altro;counseling psicologico
+101;2026-11-17;Lab di chimica con strumenti vecchi, metà non funzionano.;negativo;-2;laboratorio di chimica;Strutture;laboratorio di chimica
+102;2026-11-17;Il bar ha prezzi onesti e il caffè è buono ☕;positivo;1;bar;Mensa;bar
+103;2026-11-17;Can I pay the canteen with a foreign card?;neutro;0;pagamento;Mensa;pagamento
+104;2026-11-17;Piattaforma esami lenta ma almeno non si è bloccata.;neutro;0;piattaforma esami;Orari ed esami;piattaforma esami
+105;2026-11-18;Il portale della segreteria è la cosa migliore fatta quest'anno. Non che ci volesse molto.;neutro;0;portale della segreteria;Segreteria;portale della segreteria
+106;2026-11-20;Biblioteca aperta la domenica in via sperimentale: grazie, ci voleva!;positivo;2;apertura domenicale;Biblioteca;apertura domenicale
+107;2026-11-20;Il docente di informatica ha caricato le soluzioni degli eserczi, utilissimo;positivo;2;soluzioni degli esercizi;Didattica;soluzioni degli esercizi
+108;2026-11-20;Aula 12 senza proiettore funzionante da un mese.;negativo;-1;proiettore guasto;Strutture;proiettore guasto
+109;2026-11-20;Questionario di valutazione troppo lungo, l'ho lasciato a metà.;negativo;-1;questionario;Altro;questionario
+110;2026-11-21;Mensa con troppa plastica monouso, si potrebbe fare meglio.;negativo;-1;plastica monouso;Mensa;plastica monouso
+111;2026-11-21;Ci vorrebbero più panchine e spazi verdi nel cortile.;neutro;0;spazi verdi;Strutture;spazi verdi
+112;2026-11-22;La nuova app dell'ateneo raccoglie tutto: orari, esami, mensa. Ottima 📱;positivo;2;app dell'ateneo;Comunicazione;app dell'ateneo
+113;2026-11-22;Le chat di gruppo del corso sono più informate del sito ufficiale.;negativo;-1;informazioni ufficiali;Comunicazione;informazioni ufficiali
+114;2026-11-23;Wi-fi ok, mensa ok, segreteria ok. Per una volta va tutto bene 😌;positivo;2;giudizio generale;Altro;giudizio generale
+115;2026-11-23;Il riscaldamento ora è regolato bene, finalmente.;positivo;1;riscaldamento;Strutture;riscaldamento
+116;2026-11-24;Parcheggio ancora pieno alle 8... servirebbero piu posti;negativo;-1;parcheggio;Trasporti;parcheggio
+117;2026-11-24;Ricevimento docenti solo su appuntamento online, comodo.;positivo;1;ricevimento online;Didattica;ricevimento online
+118;2026-11-24;Esame di analisi corretto in tempi record, voti già online 🚀;positivo;2;correzione esami;Orari ed esami;correzione esami
+119;2026-11-24;Il tirocinio proposto dall'ufficio placement è in linea con i miei studi.;positivo;2;tirocinio;Altro;tirocinio
+120;2026-11-25;👍;positivo;1;emoji;Altro;emoji
